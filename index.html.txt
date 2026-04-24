@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Free Crypto Guide Switzerland 🇨🇭</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {font-family: Arial; background:#f5f5f5; text-align:center;}
+.container {background:white; padding:20px; margin:50px auto; width:90%; max-width:400px; border-radius:10px;}
+.btn {background:#28a745; color:white; padding:15px; border:none; border-radius:5px; font-size:16px;}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h2>🇨🇭 Free Crypto Guide for Switzerland</h2>
+<p>Learn how people in Switzerland earn from crypto safely.</p>
+
+<ul style="text-align:left;">
+<li>✔ Beginner friendly</li>
+<li>✔ No investment needed</li>
+<li>✔ Updated 2026 guide</li>
+</ul>
+
+<p><b>Unlock full guide below 👇</b></p>
+
+<!-- CONTENT LOCKER CODE -->
+<button class="btn">Unlock Now</button>
+
+</div>
+
+</body>
+</html>
